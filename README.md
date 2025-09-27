@@ -28,6 +28,7 @@ This project demonstrates two authentication methods using Express:
 3. **Expected Response**:
    - A successful authentication will return the desired response.
    - If the authentication fails or no credentials are provided, you will receive a `401 Unauthorized` response.
+   ![alt text](image.png)
 
 ## Cookie Authentication
 
@@ -45,6 +46,9 @@ This project demonstrates two authentication methods using Express:
    - In the **Cookies** section of Postman, add the authentication token from the previous request.
    - Send the request to the protected route (e.g., `http://localhost:3000/protected`).
    - If the cookie is valid, the server will return the requested data; otherwise, a `401 Unauthorized` will be returned.
+   ![alt text](image-1.png)
+   ![alt text](image-2.png)
+   ![alt text](image-3.png)
 
 ## Dependencies
 - Express
